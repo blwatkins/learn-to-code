@@ -2,7 +2,7 @@
 title: 'What is Code? An Introduction to Programming'
 layout: 'custom-post'
 date: 2026-03-18
-modified_date: 2026-09-10
+modified_date: 2026-11-30
 toc: true
 read_time: true
 ---
@@ -28,11 +28,6 @@ This format instructs the computer's operations at the lowest level, with comman
 
 Hello, World! is a simple program that outputs the text "Hello, World!" to the console or screen.
 It is often used as a first program for beginners to learn the basic syntax of a programming language and to verify that their programming environment is set up correctly.
-
-For additional information about Hello, World! programs, the following resources may be helpful:
-
-- [Wikipedia - "Hello, World!" program](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)
-- [CodeInterview - The History of Hello World: A Brief Overview](https://codeinterview.io/blog/the-history-of-hello-world-a-brief-overview/)
 
 ### JavaScript
 
@@ -62,6 +57,13 @@ Python is a general-purpose programming language known for its simplicity and re
 print("Hello, World!")
 ```
 
+### Hello, World! Resources
+
+For additional information about Hello, World! programs, the following resources may be helpful:
+
+- [Wikipedia - "Hello, World!" program](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program)
+- [CodeInterview - The History of Hello World: A Brief Overview](https://codeinterview.io/blog/the-history-of-hello-world-a-brief-overview/)
+
 ## How do you select a programming language?
 
 There's no one-size-fits-all answer to this question, as the best programming language for a given project can depend on a variety of factors.
@@ -70,6 +72,8 @@ The choice of programming language can depend on several factors, including the 
 Some programming languages are designed for web development, like JavaScript and TypeScript, while others are better for data analysis or machine learning, like Python, or system programming, like C++ and C.
 The popularity and community support for a programming language can also influence the decision, as a larger community can provide more resources, libraries, and frameworks to help with development.
 It may be that a project could be successfully completed using multiple programming languages, and the choice comes down to personal preference or specific project requirements.
+
+### Programming Language Selection Resources
 
 For additional information on how to select a programming language, the following resources may be helpful:
 
