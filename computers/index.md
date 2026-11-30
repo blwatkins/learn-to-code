@@ -5,8 +5,6 @@ author:
 date: 2026-05-06
 modified_date: 2026-05-06
 title: "Computers"
-tags:
-  - computers
 toc: false
 ---
 

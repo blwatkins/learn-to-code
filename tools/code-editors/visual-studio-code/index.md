@@ -15,10 +15,7 @@ toc: false
 
 For additional information about Visual Studio Code, the following resources may be helpful:
 
-[Visual Studio Code](https://code.visualstudio.com/)
-
-[Visual Studio Code Docs - Debug code with Visual Studio Code](https://code.visualstudio.com/docs/debugtest/debugging)
-
-[BioErrorLog Tech Blog - How to Set Git Bash as Default Terminal in VSCode](https://en.bioerrorlog.work/entry/vscode-default-terminal-git-bash)
-
-[Neutron Dev - VS Code Integrate Git Bash as Default Terminal](https://neutrondev.com/vs-code-integrate-git-bash-default-terminal/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio Code Docs - Debug code with Visual Studio Code](https://code.visualstudio.com/docs/debugtest/debugging)
+- [BioErrorLog Tech Blog - How to Set Git Bash as Default Terminal in VSCode](https://en.bioerrorlog.work/entry/vscode-default-terminal-git-bash)
+- [Neutron Dev - VS Code Integrate Git Bash as Default Terminal](https://neutrondev.com/vs-code-integrate-git-bash-default-terminal/)
