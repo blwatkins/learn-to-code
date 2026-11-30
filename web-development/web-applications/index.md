@@ -1,13 +1,10 @@
 ---
-layout: custom-post
+title: 'Web Applications'
+layout: 'custom-post'
 author:
-  - Brittni Watkins
+  - 'Brittni Watkins'
 date: 2026-05-07
 modified_date: 2026-09-10
-title: "Web Applications"
-tags:
-  - web development
-  - web applications
 toc: false
 read_time: false
 ---

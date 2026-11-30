@@ -1,12 +1,10 @@
 ---
-layout: custom-post
+title: 'Web Development'
+layout: 'custom-post'
 author:
-  - Brittni Watkins
+  - 'Brittni Watkins'
 date: 2026-05-07
 modified_date: 2026-09-10
-title: "Web Development"
-tags:
-  - web development
 toc: true
 read_time: false
 ---
