@@ -25,4 +25,4 @@ For additional information about asymmetric encryption, the following resources 
 - [freeCodeCamp - Symmetric and Asymmetric Key Encryption – Explained in Plain English](https://www.freecodecamp.org/news/encryption-explained-in-plain-english/)
 - [IBM - What is asymmetric encryption?](https://www.ibm.com/think/topics/asymmetric-encryption)
 - [Cloudflare - What is asymmetric encryption?](https://www.cloudflare.com/learning/ssl/what-is-asymmetric-encryption/)
-- [Cloudflare: How does public key cryptography work?](https://www.cloudflare.com/learning/ssl/how-does-public-key-encryption-work/)
+- [Cloudflare - How does public key cryptography work?](https://www.cloudflare.com/learning/ssl/how-does-public-key-encryption-work/)

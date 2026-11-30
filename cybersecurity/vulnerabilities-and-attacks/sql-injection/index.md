@@ -9,4 +9,4 @@ read_time: false
 
 For additional information about SQL injection, the following resources may be helpful:
 
-- [YouTube: Brittni Builds - *Learning - Web Development: Security - SQL Injection* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzPIXTiKqFj55rCY4S2TMxIe&si=SGT2XiEC2Q4pXnlt)
+- [YouTube: Brittni Builds - *Learning - Cybersecurity: SQL Injection* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzPIXTiKqFj55rCY4S2TMxIe)

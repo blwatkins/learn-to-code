@@ -21,5 +21,5 @@ For additional information about secure shell (SSH), the following resources may
 - [Tutorials Point - What are the differences between SSL and SSH?](https://www.tutorialspoint.com/article/what-are-the-differences-between-ssl-and-ssh)
 - [Codecademy Articles - Network Security Protocols: TLS, IPSec, and SSH Explained](https://www.codecademy.com/article/network-security-protocols-tls-ipsec-ssh-explained)
 - [GeeksforGeeks - Performing Advanced SSH](https://www.geeksforgeeks.org/linux-unix/performing-advanced-ssh/)
-- [YouTube: Brittni Builds - *Learning - SSH* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzMKZUJamqC3VxT2UshcdXaX&si=k0Z9TSwp-ERswn6H)
+- [YouTube: Brittni Builds - *Learning - SSH* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzMKZUJamqC3VxT2UshcdXaX)
 - [Tutorials Point - Secure Shell (SSH) Course](https://market.tutorialspoint.com/course/mastering-secure-shell-ssh/index.asp)

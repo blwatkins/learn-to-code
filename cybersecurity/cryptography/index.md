@@ -26,4 +26,4 @@ For additional information about cryptography, the following resources may be he
 - [freeCodeCamp - The Cryptography Handbook: Exploring RSA PKCSv1.5, OAEP, and PSS](https://www.freecodecamp.org/news/the-cryptography-handbook-rsa-algorithm/)
 - [SitePoint - A Deep Dive into Cryptography](https://www.sitepoint.com/cryptography-deep-dive/)
 - [freeCodeCamp - Encryption Algorithms Explained with Examples](https://www.freecodecamp.org/news/understanding-encryption-algorithms/)
-- [YouTube: Brittni Builds - *Learning - Cryptography* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzNQHlXSw5aknzza9Su3jRXn&si=VIg-_2C818QIcsjt)
+- [YouTube: Brittni Builds - *Learning - Cybersecurity: Cryptography* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzNQHlXSw5aknzza9Su3jRXn)
