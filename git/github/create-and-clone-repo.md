@@ -34,7 +34,7 @@ In this case, the code will be held on GitHub servers.
 You can interact with this code via the GitHub website, and you can run, test, and debug the code using [GitHub Codespaces](https://docs.github.com/en/codespaces).
 Accessing a remote repository always requires a network connection because accessing the code requires access to the GitHub website.
 
-It is possible to have a local repository that does not have a corresponding remote repository on GitHub, and it is possible to have a remote repository on GitHub that does not have a corresponding local repository on your computer. 
+It is possible to have a local repository that does not have a corresponding remote repository on GitHub, and it is possible to have a remote repository on GitHub that does not have a corresponding local repository on your computer.
 For this tutorial, we will be creating a remote repository on the GitHub website, and cloning that remote repository so that we have a corresponding local repository on our computer.
 
 After cloning the remote repository, changes to the local repository will not be synced automatically to the remote repository, nor vice versa.
@@ -117,7 +117,7 @@ git clone REPOSITORY_URL_HERE
 
 > [!CAUTION]
 > ***Do NOT clone repositories from unverified sources.***
-> 
+>
 > ***Do NOT clone repositories from developers you do not trust.***
 
 <br/>

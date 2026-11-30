@@ -12,8 +12,8 @@ read_time: false
 [Git](https://git-scm.com/) is a version control software that allows us to save and restore different versions of our files at various points.
 It is a powerful tool that allows us to track changes, collaborate with others, and manage our codebase effectively.
 
-We have a few options for installing Git, and those options change depending on the operating system you are using. 
-In this tutorial, I will walk you through the installation process for Windows and macOS. 
+We have a few options for installing Git, and those options change depending on the operating system you are using.
+In this tutorial, I will walk you through the installation process for Windows and macOS.
 If you are using Linux, you can find download instructions for your specific distribution on the [Git website](https://git-scm.com/downloads/linux).
 
 ## Installing Git for Windows
@@ -26,10 +26,10 @@ Download Git from the [Git website](https://git-scm.com/downloads/win).
 
 ### Step 2: Install Git to Windows
 
-Follow all instructions and prompts in the installation program. 
+Follow all instructions and prompts in the installation program.
 Be sure to opt-in to installing the GitBash application.
 
-Windows does not come with a Unix shell command line interface (CLI) by default. 
+Windows does not come with a Unix shell command line interface (CLI) by default.
 Installing GitBash will allow us to navigate through our operating system using common Unix shell commands that we would use with macOS or Linux machines.
 
 ### Step 3: Confirm Windows Git Installation
@@ -50,7 +50,7 @@ Do you see a version number? If yes, congratulations! You have successfully inst
 
 ## Installing Git for macOS
 
-You can find the official Git installation instructions for macOS on the [Git website](https://git-scm.com/downloads/mac). 
+You can find the official Git installation instructions for macOS on the [Git website](https://git-scm.com/downloads/mac).
 This guide will walk through the steps to install Git using [Homebrew](https://brew.sh/).
 
 ### Step 1: Install Homebrew
