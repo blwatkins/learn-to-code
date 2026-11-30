@@ -51,6 +51,5 @@ exclude:
   - .ruby-version
   - Gemfile
   - Gemfile.lock
-  - LICENSE
   - README.md
   - vendor
