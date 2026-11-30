@@ -1,5 +1,5 @@
 ---
-title: 'Web Development - URLs'
+title: 'URLs'
 layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-09-10

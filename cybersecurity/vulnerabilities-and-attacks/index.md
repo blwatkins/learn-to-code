@@ -1,5 +1,5 @@
 ---
-title: 'Cybersecurity - Vulnerabilities and Attacks'
+title: 'Vulnerabilities and Attacks'
 layout: 'custom-post'
 date: 2026-04-02
 modified_date: 2026-11-30

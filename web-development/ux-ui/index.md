@@ -1,5 +1,5 @@
 ---
-title: 'Web Development - User Experience (UX) and User Interface (UI)'
+title: 'User Experience (UX) and User Interface (UI)'
 layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-09-10

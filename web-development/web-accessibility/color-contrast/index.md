@@ -1,5 +1,5 @@
 ---
-title: 'Web Accessibility - Color Contrast'
+title: 'Color Contrast'
 layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-09-10
