@@ -24,7 +24,7 @@ layout: 'page'
 ### Git and GitHub
 
 - [Git](./git)
-  - [Git Installation](git/installation.md)
+  - [Git Installation](./git/installation.md)
   - Git Commands
     - [`git config`](./git/git-config)
     - [`git branch` and `git checkout`](./git/git-branch)
@@ -32,7 +32,7 @@ layout: 'page'
 - [GitHub](./git/github)
   - [Create and Clone a GitHub Repository](./git/github/create-and-clone-repo.md)
 
-## Web Development
+### Web Development
 
 - [Web Development](./web-development)
   - [Uniform Resource Locators (URLs)](./web-development/urls)
@@ -50,7 +50,7 @@ layout: 'page'
     - [CSS](./web-development/html-and-css/02_css)
       - [CSS Variables](./web-development/html-and-css/02_css/css-variables)
 
-## Cybersecurity
+### Cybersecurity
 
 - [Cybersecurity](./cybersecurity)
   - [Cryptography](./cybersecurity/cryptography)

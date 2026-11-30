@@ -153,4 +153,4 @@ I believe Git is successfully installed and configured when you are able to do t
 1. Commit a change to a local repository and push it up to a remote repository
 1. Commit a change to a remote repository and pull it down to a local repository
 
-Additional information about cloning a remote GitHub repository can be found in the [Create and Clone a GitHub Repository guide](github/create-and-clone-repo.md).
+Additional information about cloning a remote GitHub repository can be found in the [Create and Clone a GitHub Repository guide](./github/create-and-clone-repo.md).
