@@ -9,5 +9,5 @@ read_time: false
 
 For additional information about MetaMask, the following resources may be helpful:
 
-- [MetaMask](https://metamask.io/)
+- [MetaMask](https://metamask.com/)
 - [YouTube: Brittni Builds - *Learning - Blockchain: MetaMask* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzMCfPlV2fDlflwLj6V_8s9A)
