@@ -1,15 +1,10 @@
 ---
-layout: custom-post
+title: 'What is Code? An Introduction to Programming'
+layout: 'custom-post'
 author:
-  - Brittni Watkins
+  - 'Brittni Watkins'
 date: 2026-03-18
 modified_date: 2026-09-10
-title: "What is Code? An Introduction to Programming"
-tags:
-  - code
-  - introduction
-  - hello world
-  - programming languages
 toc: true
 read_time: true
 ---

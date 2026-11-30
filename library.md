@@ -1,23 +1,29 @@
 ---
-layout: custom-post
+title: 'Brittni''s Library'
+layout: 'custom-post'
 author:
-  - Brittni Watkins
+  - 'Brittni Watkins'
 date: 2026-05-05
-modified_date: 2026-09-10
-title: "Brittni's Library"
-tags:
-  - tutorials
-  - resources
-  - books
+modified_date: 2026-11-30
 toc: true
 read_time: false
 ---
 
-The following is a list of books that I have found to be helpful in my learning journey as a programmer and creative coder.
+These are books that have helped me in my learning journey as a programmer, developer, software engineer, and creative technologist.
 These books cover a range of topics, including programming languages, software development, design patterns, and more.
 Some of these books are available for free online, while others may require purchase or access through a library.
 
 I am not affiliated with or sponsored by any of the books, authors, or retailers linked on this page.
+
+## Computers and Computer Engineering
+
+- [*Code: The Hidden Language of Computer Hardware and Software*, by Charles Petzold](https://www.amazon.com/dp/0137909101)
+- [*The Elements of Computing Systems: Building a Modern Computer from First Principles*, by Noam Nisan & Simon Schocken](https://www.nand2tetris.org/)
+
+## Creative Coding
+
+- [*Form and Code*, by Casey Reas & Chandler McWilliams](https://formandcode.com/)
+- [*Code as Creative Medium: A Handbook for Computational Art and Design*, by Tega Brain](https://www.amazon.com/dp/0262542048)
 
 ## Software Development
 
@@ -26,16 +32,6 @@ I am not affiliated with or sponsored by any of the books, authors, or retailers
 ### Design Patterns
 
 - [*Head First Design Patterns: Building Extensible and Maintainable Object-Oriented Software*, by Eric Freeman & Elisabeth Robson](https://www.amazon.com/dp/149207800X)
-
-### Creative Coding
-
-- [*Form and Code*, by Casey Reas & Chandler McWilliams](https://formandcode.com/)
-- [*Code as Creative Medium: A Handbook for Computational Art and Design*, by Tega Brain](https://www.amazon.com/dp/0262542048)
-
-## Computers and Computer Engineering
-
-- [*Code: The Hidden Language of Computer Hardware and Software*, by Charles Petzold](https://www.amazon.com/dp/0137909101)
-- [*The Elements of Computing Systems: Building a Modern Computer from First Principles*, by Noam Nisan & Simon Schocken](https://www.nand2tetris.org/)
 
 ## Programming Languages
 
