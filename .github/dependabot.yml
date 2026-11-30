@@ -1,32 +1,47 @@
-# Please see the documentation for all configuration options:
-# https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
-
 version: 2
 updates:
-  - package-ecosystem: github-actions
-    directory: "/"
+  - package-ecosystem: 'github-actions'
+    directory: '/'
     schedule:
-      interval: monthly
-    target-branch: "main"
+      interval: 'monthly'
+    target-branch: 'main'
     allow:
-      - dependency-type: "direct"
+      - dependency-type: 'direct'
     commit-message:
-      prefix: "dependabot github-actions update"
-      include: "scope"
+      prefix: 'dependabot github-actions update'
+      include: 'scope'
     labels:
-      - "dependencies"
-      - "github actions"
+      - 'dependencies'
+      - 'github actions'
+    groups:
+      github-actions-dependencies:
+        applies-to: 'version-updates'
+        patterns:
+          - '*'
+      github-actions-dependencies-security:
+        applies-to: 'security-updates'
+        patterns:
+          - '*'
 
-  - package-ecosystem: bundler
-    directory: "/"
+  - package-ecosystem: 'bundler'
+    directory: '/'
     schedule:
-      interval: monthly
-    target-branch: "main"
+      interval: 'monthly'
+    target-branch: 'main'
     allow:
-      - dependency-type: "direct"
+      - dependency-type: 'direct'
     commit-message:
-      prefix: "dependabot bundler update"
-      include: "scope"
+      prefix: 'dependabot bundler update'
+      include: 'scope'
     labels:
-      - "dependencies"
-      - "ruby"
+      - 'dependencies'
+      - 'ruby'
+    groups:
+      ruby-dependencies:
+        applies-to: 'version-updates'
+        patterns:
+          - '*'
+      ruby-dependencies-security:
+        applies-to: 'security-updates'
+        patterns:
+          - '*'
