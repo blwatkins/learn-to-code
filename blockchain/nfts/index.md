@@ -1,20 +1,18 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Non-Fungible Tokens (NFTs)'
+layout: 'custom-post'
 date: 2026-05-28
-modified_date: 2026-09-10
-title: "Non-Fungible Tokens (NFTs)"
-tags:
-  - blockchain
-  - nfts
+modified_date: 2026-11-30
 toc: true
+read_time: false
 ---
 
 ## Marketplaces and Platforms
 
 For browsing, buying, and selling non-fungible tokens (NFTs), the following marketplaces and platforms may be helpful.
-Please be sure to do your own research, learn about Web3 security and best practices, and exercise caution when engaging in any transactions involving NFTs, cryptocurrency, and blockchain. The following list is not exhaustive and is not an endorsement of any particular marketplace, platform, or blockchain. Platforms have been listed in alphabetical order.
+Please be sure to do your own research, learn about Web3 security and best practices, and exercise caution when engaging in any transactions involving NFTs, cryptocurrency, and blockchain.
+The following list is not exhaustive and is not an endorsement of any particular marketplace, platform, or blockchain.
+Platforms have been listed in alphabetical order.
 
 - [Art Blocks](https://www.artblocks.io/)
 - [Blur](https://blur.io/)
@@ -37,4 +35,4 @@ For additional information about non-fungible tokens (NFTs), the following resou
 - [Codecademy Docs - NFT](https://www.codecademy.com/resources/docs/general/nft)
 - [OpenSea Learn - What is an NFT?](https://opensea.io/learn/nft/what-are-nfts)
 - [OpenSea](https://opensea.io/)
-- [YouTube: Brittni Watkins - *Learning - Blockchain: NFTs* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzO0FvywLM0Ee2psKEgdkUwX)
+- [YouTube: Brittni Builds - *Learning - Blockchain: NFTs* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzO0FvywLM0Ee2psKEgdkUwX)

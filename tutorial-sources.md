@@ -1,15 +1,8 @@
 ---
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Tutorial Sources'
+layout: 'custom-post'
 date: 2026-03-31
 modified_date: 2026-09-10
-title: "Tutorial Sources"
-tags:
-  - tutorials
-  - resources
-  - courses
-  - links
 toc: false
 read_time: false
 ---

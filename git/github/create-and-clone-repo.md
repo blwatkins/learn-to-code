@@ -1,17 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Create and Clone a GitHub Repository'
+layout: 'custom-post'
 date: 2025-05-20
-modified_date: 2026-05-06
-title: "Create and Clone a GitHub Repository"
-tags:
-  - git
-  - github
-  - create a repository
-  - new repository
-  - clone a repository
+modified_date: 2026-11-30
 toc: true
+read_time: true
 ---
 
 ## Introduction
@@ -23,9 +16,10 @@ In this guide, we will walk through how to create a new GitHub repository and ho
 
 To complete this tutorial, you will need the following:
 
+<!-- TODO - Link to Unix Shell Installation guide -->
 1. A [GitHub](https://github.com/) account
-1. A Unix shell command line interface (CLI) installed on your computer. Additional information about installing a CLI can be found in the [Unix Shell Installation guide](../../unix/01_getting-started/01_installation).
-1. Git installed on your computer. Additional information about installing Git can be found in the [Git Installation guide](../01_getting-started/01_installation).
+1. A Unix shell command line interface (CLI) installed on your computer.
+1. Git installed on your computer. Additional information about installing Git can be found in the [Git Installation guide](../installation.md).
 
 ## Local Repository vs. Remote Repository
 
@@ -40,7 +34,7 @@ In this case, the code will be held on GitHub servers.
 You can interact with this code via the GitHub website, and you can run, test, and debug the code using [GitHub Codespaces](https://docs.github.com/en/codespaces).
 Accessing a remote repository always requires a network connection because accessing the code requires access to the GitHub website.
 
-It is possible to have a local repository that does not have a corresponding remote repository on GitHub, and it is possible to have a remote repository on GitHub that does not have a corresponding local repository on your computer. 
+It is possible to have a local repository that does not have a corresponding remote repository on GitHub, and it is possible to have a remote repository on GitHub that does not have a corresponding local repository on your computer.
 For this tutorial, we will be creating a remote repository on the GitHub website, and cloning that remote repository so that we have a corresponding local repository on our computer.
 
 After cloning the remote repository, changes to the local repository will not be synced automatically to the remote repository, nor vice versa.
@@ -61,15 +55,14 @@ If you are using an SSH key to authenticate to GitHub, you will clone repositori
 If you would like to authenticate to GitHub using a personal access token, you can follow the provided instructions on the [GitHub Docs - Managing your personal access tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) page.
 If you are using a personal access token to authenticate to GitHub, you will clone repositories using the `HTTPS` URL.
 
+### GitHub Authentication Resources
+
 For additional information about GitHub Authentication, the following resources may be helpful:
 
-[GitHub Docs - Authentication](https://docs.github.com/en/authentication)
-
-[GitHub Docs - Connecting to GitHub with SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
-
-[W3Schools - Git Security SSH](https://www.w3schools.com/git/git_security_ssh.asp)
-
-[Tutorials Point - Git - SSH Protocol](https://www.tutorialspoint.com/git/git-the-ssh-protocol.htm)
+- [GitHub Docs - Authentication](https://docs.github.com/en/authentication)
+- [GitHub Docs - Connecting to GitHub with SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+- [W3Schools - Git Security SSH](https://www.w3schools.com/git/git_security_ssh.asp)
+- [Tutorials Point - Git - SSH Protocol](https://www.tutorialspoint.com/git/git-the-ssh-protocol.htm)
 
 ## Create a New Repository
 
@@ -110,8 +103,8 @@ If you are using an SSH key to authenticate to GitHub, you will clone repositori
 
 Copy the address provided by GitHub.
 
+<!-- TODO - Link to Unix Shell Commands guide -->
 Open a Unix shell CLI and navigate to the directory of your choice using the appropriate Unix shell commands.
-Additional information about Unix shell commands can be found in the [Useful Unix Commands guide](../../unix/commands.md).
 
 Type and execute the following command, using the repository URL copied from GitHub.
 Follow any prompts needed to authenticate your account.
@@ -124,7 +117,7 @@ git clone REPOSITORY_URL_HERE
 
 > [!CAUTION]
 > ***Do NOT clone repositories from unverified sources.***
-> 
+>
 > ***Do NOT clone repositories from developers you do not trust.***
 
 <br/>
@@ -136,4 +129,4 @@ If yes, congratulations! You have successfully cloned your repository.
 
 For additional information about GitHub and GitHub repositories, the following resources may be helpful:
 
-[GitHub Docs](https://docs.github.com/en)
+- [GitHub Docs](https://docs.github.com/en)

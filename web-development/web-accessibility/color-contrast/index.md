@@ -1,16 +1,8 @@
 ---
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Color Contrast'
+layout: 'custom-post'
 date: 2026-05-17
-modified_date: 2026-09-10
-title: "Web Accessibility - Color Contrast"
-tags:
-  - colors
-  - web development
-  - ux/ui
-  - web accessibility
-  - color contrast
+modified_date: 2026-11-30
 toc: false
 read_time: false
 ---
