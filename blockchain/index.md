@@ -18,9 +18,9 @@ It is designed to be secure, transparent, and tamper-resistant, making it an ide
 - [Cryptocurrency Wallets](./wallets)
   - [MetaMask](./wallets/wallet-providers/metamask)
 - EVM Blockchains
-  - [Ethereum](./evm-blockchains/ethereum)
-  - [Base](./evm-blockchains/base)
-  - [Polygon](./evm-blockchains/polygon)
+  - [Ethereum](./blockchains/evm-blockchains/ethereum)
+  - [Base](./blockchains/evm-blockchains/base)
+  - [Polygon](./blockchains/evm-blockchains/polygon)
 - [Non-Fungible Tokens (NFTs)](./nfts)
 - [Web3](./web3)
 - [Smart Contracts](./smart-contracts)
