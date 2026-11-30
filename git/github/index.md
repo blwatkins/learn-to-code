@@ -14,7 +14,7 @@ Using Git and GitHub together, a developer can update their code, track changes,
 
 ## Git vs. GitHub
 
-Git is software that runs locally on your computer. 
+Git is software that runs locally on your computer.
 It is possible to use Git to track changes in local code repositories on your computer without ever creating a GitHub account, or any other Git host account.
 
 GitHub is a remote host and social development platform for code being managed with Git version control.
