@@ -4,7 +4,7 @@
 
 Notes, guides, resources, and references for learning software development and creative coding.
 
-## Project Links and Status Badges
+## Repo Status Badges
 
 ### [GitHub](https://github.com/blwatkins/learn-to-code)
 
@@ -22,7 +22,7 @@ Notes, guides, resources, and references for learning software development and c
 ![CodeQL](https://github.com/blwatkins/learn-to-code/actions/workflows/codeql.yml/badge.svg)
 ![Deploy GitHub Pages with Jekyll](https://github.com/blwatkins/learn-to-code/actions/workflows/gh-pages-jekyll.yml/badge.svg)
 
-## Thank Yous
+## Thank You
 
 A huge thank you to all the open source contributors who have made this project possible by creating and maintaining the libraries and tools used in this project, and to the open source community for fostering collaboration and innovation.
 
