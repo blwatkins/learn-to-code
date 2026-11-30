@@ -2,7 +2,7 @@
 title: 'Cross-Origin Resource Sharing (CORS)'
 layout: 'custom-post'
 date: 2026-04-02
-modified_date: 2026-05-06
+modified_date: 2026-11-30
 toc: false
 read_time: false
 ---

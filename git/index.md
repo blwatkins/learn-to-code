@@ -2,7 +2,7 @@
 title: 'Git'
 layout: 'custom-post'
 date: 2025-05-13
-modified_date: 2026-05-17
+modified_date: 2026-11-30
 toc: true
 read_time: false
 ---
@@ -14,7 +14,7 @@ It is a powerful tool that allows us to track changes, collaborate with others, 
 
 ## Guides
 
-- [Git Installation](01_installation)
+- [Git Installation](./installation.md)
 - [GitHub](./github)
 - [`git config`](./git-config)
 - [`git branch` and `git checkout`](./git-branch)
