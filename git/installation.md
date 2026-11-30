@@ -1,13 +1,10 @@
 ---
-layout: post
+title: 'Git Installation'
+layout: 'custom-post'
 date: 2025-05-13
-modified_date: 2026-05-05
-title: "Git Installation"
-tags:
-  - git
-  - version control
-  - installation
+modified_date: 2026-11-30
 toc: true
+read_time: false
 ---
 
 ## Introduction
@@ -145,9 +142,8 @@ git config --global --list
 
 For additional information about first time Git setup, the following resources may be helpful:
 
-[Pro Git Book: First-Time Git Setup](https://git-scm.com/book/ms/v2/Getting-Started-First-Time-Git-Setup)
-
-[GitHub Docs: Setting your commit email address](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address)
+- [Pro Git Book: First-Time Git Setup](https://git-scm.com/book/ms/v2/Getting-Started-First-Time-Git-Setup)
+- [GitHub Docs: Setting your commit email address](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/setting-your-commit-email-address)
 
 ## Successful Git Installation and Set Up
 

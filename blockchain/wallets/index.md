@@ -1,15 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Cryptocurrency Wallets'
+layout: 'custom-post'
 date: 2026-05-28
-modified_date: 2026-05-28
-title: "Cryptocurrency Wallets"
-tags:
-  - blockchain
-  - cryptocurrency
-  - wallets
+modified_date: 2026-11-30
 toc: false
+read_time: false
 ---
 
 ## Introduction
@@ -19,14 +14,12 @@ Cryptocurrency wallets do not store the cryptocurrency itself, but rather the pr
 
 ## Guides
 
-* [MetaMask](./wallet-providers/metamask)
+- [MetaMask](./wallet-providers/metamask)
 
 ## Resources and References
 
 For additional information about cryptocurrency wallets, the following resources may be helpful:
 
-[Coinbase Learn - What is a crypto wallet?](https://www.coinbase.com/learn/crypto-basics/what-is-a-crypto-wallet)
-
-[OpenSea Learn - What is a crypto wallet?](https://opensea.io/learn/token/what-is-crypto-wallet)
-
-[YouTube: Brittni Builds - *Learning - Blockchain: Cryptocurrency Wallets* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzODePyyN95vSx0i1AaMg1br)
+- [Coinbase Learn - What is a crypto wallet?](https://www.coinbase.com/learn/crypto-basics/what-is-a-crypto-wallet)
+- [OpenSea Learn - What is a crypto wallet?](https://opensea.io/learn/token/what-is-crypto-wallet)
+- [YouTube: Brittni Builds - *Learning - Blockchain: Cryptocurrency Wallets* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzODePyyN95vSx0i1AaMg1br)

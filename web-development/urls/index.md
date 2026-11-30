@@ -1,14 +1,8 @@
 ---
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Web Development - URLs'
+layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-09-10
-title: "Web Development - URLs"
-tags:
-  - web development
-  - url
-  - uniform resource locator
 toc: false
 read_time: false
 ---

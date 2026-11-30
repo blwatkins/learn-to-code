@@ -1,14 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'HTML'
+layout: 'custom-post'
 date: 2026-05-17
-modified_date: 2026-05-17
-title: "HTML"
-tags:
-  - html
-  - web development
+modified_date: 2026-11-30
 toc: true
+read_time: false
 ---
 
 ## Introduction
@@ -22,12 +18,12 @@ Every page on the web is rendered in your browser using HTML, and it works along
 
 ## Guides
 
-* [HTML Entities](./html-entities)
-* [HTML Character Sets](./html-character-sets)
-* [HTML Semantic Elements](./semantic-elements)
+- [HTML Entities](./html-entities)
+- [HTML Character Sets](./html-character-sets)
+- [HTML Semantic Elements](./semantic-elements)
 
 ## Resources and References
 
 For additional information about HTML, the following resources may be helpful:
 
-[MDN Web Docs - HTML: HyperText Markup Language](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [MDN Web Docs - HTML: HyperText Markup Language](https://developer.mozilla.org/en-US/docs/Web/HTML)

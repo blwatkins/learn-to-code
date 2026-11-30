@@ -1,13 +1,8 @@
 ---
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Favicon'
+layout: 'custom-post'
 date: 2026-04-21
 modified_date: 2026-09-10
-title: "Favicon"
-tags:
-  - web development
-  - favicon
 toc: true
 read_time: false
 ---
