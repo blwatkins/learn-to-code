@@ -1,14 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Non-Fungible Tokens (NFTs)'
+layout: 'custom-post'
 date: 2026-05-28
 modified_date: 2026-09-10
-title: "Non-Fungible Tokens (NFTs)"
-tags:
-  - blockchain
-  - nfts
 toc: true
+read_time: false
 ---
 
 ## Marketplaces and Platforms

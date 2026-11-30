@@ -1,8 +1,6 @@
 ---
 title: 'What is Code? An Introduction to Programming'
 layout: 'custom-post'
-author:
-  - 'Brittni Watkins'
 date: 2026-03-18
 modified_date: 2026-09-10
 toc: true

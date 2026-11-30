@@ -1,14 +1,8 @@
 ---
-layout: custom-post
-author:
-  - Brittni Watkins
+title: 'Web Development - Icons'
+layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-09-10
-title: "Web Development - Icons"
-tags:
-  - icons
-  - web development
-  - ux/ui
 toc: false
 read_time: false
 ---

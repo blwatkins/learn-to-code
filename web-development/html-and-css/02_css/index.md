@@ -1,14 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'CSS'
+layout: 'custom-post'
 date: 2026-05-17
 modified_date: 2026-05-17
-title: "CSS"
-tags:
-  - css
-  - web development
 toc: true
+read_time: false
 ---
 
 ## Introduction
@@ -20,10 +16,10 @@ CSS works alongside HTML to create the structure and design of a website, enabli
 
 ## Guides
 
-* [CSS Variables and Custom Properties](./css-variables)
+- [CSS Variables and Custom Properties](./css-variables)
 
 ## Resources and References
 
 For additional information about CSS, the following resources may be helpful:
 
-[MDN Web Docs - CSS: Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [MDN Web Docs - CSS: Cascading Style Sheets](https://developer.mozilla.org/en-US/docs/Web/CSS)

@@ -1,8 +1,6 @@
 ---
 title: 'Web Accessibility - Color Contrast'
 layout: 'custom-post'
-author:
-  - 'Brittni Watkins'
 date: 2026-05-17
 modified_date: 2026-09-10
 toc: false

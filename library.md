@@ -1,8 +1,6 @@
 ---
 title: 'Brittni''s Library'
 layout: 'custom-post'
-author:
-  - 'Brittni Watkins'
 date: 2026-05-05
 modified_date: 2026-11-30
 toc: true

@@ -1,18 +1,12 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Principle of Least Privilege (PoLP)'
+layout: 'custom-post'
 date: 2026-04-02
 modified_date: 2026-05-06
-title: "Principle of Least Privilege (PoLP)"
-tags:
-  - cybersecurity
-  - security
-  - polp
-  - principle of least privilege
 toc: false
+read_time: false
 ---
 
 For additional information about principle of least privilege, the following resources may be helpful:
 
-[CrowdStrike - Intro to The Principle of Least Privilege (POLP)](https://www.crowdstrike.com/en-us/cybersecurity-101/identity-protection/principle-of-least-privilege-polp/)
+- [CrowdStrike - Intro to The Principle of Least Privilege (POLP)](https://www.crowdstrike.com/en-us/cybersecurity-101/identity-protection/principle-of-least-privilege-polp/)

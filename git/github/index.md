@@ -1,14 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'GitHub'
+layout: 'custom-post'
 date: 2025-05-20
 modified_date: 2026-05-06
-title: "GitHub"
-tags:
-  - git
-  - github
 toc: true
+read_time: false
 ---
 
 ## Introduction
@@ -26,14 +22,12 @@ With the proper configuration, we can use Git to sync code changes between the l
 
 ## Guides
 
-* [Create and Clone a GitHub Repository](./create-and-clone-repo.md)
+- [Create and Clone a GitHub Repository](./create-and-clone-repo.md)
 
 ## Resources and References
 
 For additional information about GitHub, the following resources may be helpful:
 
-[GitHub Docs](https://docs.github.com/en)
-
-[YouTube: The Coding Train - *Git and GitHub for Poets* Playlist](https://youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV&si=7rWf1MlXiECiFbqn)
-
-[YouTube: Brittni Builds - *Learning - Git and GitHub* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzMCiKhtxJ6JDYobgLKogJAV&si=V1HSTXkBabB3hnW8)
+- [GitHub Docs](https://docs.github.com/en)
+- [YouTube: The Coding Train - *Git and GitHub for Poets* Playlist](https://youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV&si=7rWf1MlXiECiFbqn)
+- [YouTube: Brittni Builds - *Learning - Git and GitHub* Playlist](https://youtube.com/playlist?list=PLTk8vQ-hBSzMCiKhtxJ6JDYobgLKogJAV&si=V1HSTXkBabB3hnW8)

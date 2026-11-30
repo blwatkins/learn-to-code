@@ -1,16 +1,10 @@
 ---
-layout: post
-author:
-  - Brittni Watkins
+title: 'Visual Studio Code'
+layout: 'custom-post'
 date: 2026-04-07
 modified_date: 2026-05-17
-title: "Visual Studio Code"
-tags:
-  - tools
-  - code editors
-  - visual studio code
-  - vscode
 toc: false
+read_time: false
 ---
 
 For additional information about Visual Studio Code, the following resources may be helpful:
