@@ -14,7 +14,7 @@ Cryptocurrency wallets do not store the cryptocurrency itself, but rather the pr
 
 ## Guides
 
-- [MetaMask](./wallet-providers/metamask)
+- [MetaMask](./wallet-providers/metamask/index.md)
 
 ## Resources and References
 

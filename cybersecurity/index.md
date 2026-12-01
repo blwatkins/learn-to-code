@@ -13,17 +13,17 @@ The following guides provide an introduction to various cybersecurity topics tha
 
 ## Guides
 
-- [Cryptography](./cryptography)
-  - [Asymmetric Encryption](./cryptography/asymmetric-encryption)
-    - [Secure Shell (SSH)](./cryptography/asymmetric-encryption/secure-shell)
-- [Principle of Least Privilege (PoLP)](./principle-of-least-privilege)
-- [Cross-Origin Resource Sharing (CORS)](./cross-origin-resource-sharing)
-- [Vulnerabilities and Attacks](./vulnerabilities-and-attacks)
-  - [Cross-Site Request Forgery (CSRF)](./vulnerabilities-and-attacks/cross-site-request-forgery)
-  - [Cross-Site Scripting (XSS)](./vulnerabilities-and-attacks/cross-site-scripting)
-  - [Denial of Service Attacks (DoS and DDoS)](./vulnerabilities-and-attacks/denial-of-service)
-  - [SQL Injection](./vulnerabilities-and-attacks/sql-injection)
-- [Passwords](./passwords)
+- [Cryptography](./cryptography/index.md)
+  - [Asymmetric Encryption](./cryptography/asymmetric-encryption/index.md)
+    - [Secure Shell (SSH)](./cryptography/asymmetric-encryption/secure-shell/index.md)
+- [Principle of Least Privilege (PoLP)](./principle-of-least-privilege/index.md)
+- [Cross-Origin Resource Sharing (CORS)](./cross-origin-resource-sharing/index.md)
+- [Vulnerabilities and Attacks](./vulnerabilities-and-attacks/index.md)
+  - [Cross-Site Request Forgery (CSRF)](./vulnerabilities-and-attacks/cross-site-request-forgery/index.md)
+  - [Cross-Site Scripting (XSS)](./vulnerabilities-and-attacks/cross-site-scripting/index.md)
+  - [Denial of Service Attacks (DoS and DDoS)](./vulnerabilities-and-attacks/denial-of-service/index.md)
+  - [SQL Injection](./vulnerabilities-and-attacks/sql-injection/index.md)
+- [Passwords](./passwords/index.md)
 
 ## Resources and References
 
