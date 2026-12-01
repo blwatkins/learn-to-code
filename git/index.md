@@ -15,10 +15,10 @@ It is a powerful tool that allows us to track changes, collaborate with others, 
 ## Guides
 
 - [Git Installation](./installation.md)
-- [GitHub](./github)
-- [`git config`](./git-config)
-- [`git branch` and `git checkout`](./git-branch)
-- [`git tag`](./git-tag)
+- [GitHub](./github/index.md)
+- [`git config`](./git-config/index.md)
+- [`git branch` and `git checkout`](./git-branch/index.md)
+- [`git tag`](./git-tag/index.md)
 
 ## Resources and References
 

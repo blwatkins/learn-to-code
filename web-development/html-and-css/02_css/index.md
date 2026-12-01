@@ -16,7 +16,7 @@ CSS works alongside HTML to create the structure and design of a website, enabli
 
 ## Guides
 
-- [CSS Variables and Custom Properties](./css-variables)
+- [CSS Variables and Custom Properties](./css-variables/index.md)
 
 ## Resources and References
 

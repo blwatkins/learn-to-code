@@ -14,17 +14,17 @@ It is designed to be secure, transparent, and tamper-resistant, making it an ide
 
 ## Guides
 
-- [Cryptocurrency](./cryptocurrency)
-- [Cryptocurrency Wallets](./wallets)
-  - [MetaMask](./wallets/wallet-providers/metamask)
+- [Cryptocurrency](./cryptocurrency/index.md)
+- [Cryptocurrency Wallets](./wallets/index.md)
+  - [MetaMask](./wallets/wallet-providers/metamask/index.md)
 - EVM Blockchains
-  - [Ethereum](./blockchains/evm-blockchains/ethereum)
-  - [Base](./blockchains/evm-blockchains/base)
-  - [Polygon](./blockchains/evm-blockchains/polygon)
-- [Non-Fungible Tokens (NFTs)](./nfts)
-- [Web3](./web3)
-- [Smart Contracts](./smart-contracts)
-- [InterPlanetary File System (IPFS)](./ipfs)
+  - [Ethereum](./blockchains/evm-blockchains/ethereum/index.md)
+  - [Base](./blockchains/evm-blockchains/base/index.md)
+  - [Polygon](./blockchains/evm-blockchains/polygon/index.md)
+- [Non-Fungible Tokens (NFTs)](./nfts/index.md)
+- [Web3](./web3/index.md)
+- [Smart Contracts](./smart-contracts/index.md)
+- [InterPlanetary File System (IPFS)](./ipfs/index.md)
 
 ## Resources and References
 

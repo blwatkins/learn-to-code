@@ -13,7 +13,7 @@ The following guides provide an introduction to various cybersecurity vulnerabil
 
 ## Guides
 
-- [Cross-Site Request Forgery (CSRF)](./cross-site-request-forgery)
-- [Cross-Site Scripting (XSS)](./cross-site-scripting)
-- [Denial of Service Attacks (DoS and DDoS)](./denial-of-service)
-- [SQL Injection](./sql-injection)
+- [Cross-Site Request Forgery (CSRF)](./cross-site-request-forgery/index.md)
+- [Cross-Site Scripting (XSS)](./cross-site-scripting/index.md)
+- [Denial of Service Attacks (DoS and DDoS)](./denial-of-service/index.md)
+- [SQL Injection](./sql-injection/index.md)

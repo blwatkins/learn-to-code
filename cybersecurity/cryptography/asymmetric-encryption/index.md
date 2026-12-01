@@ -13,7 +13,7 @@ The following guides provide an introduction to various asymmetric encryption to
 
 ## Guides
 
-- [Secure Shell (SSH)](./secure-shell)
+- [Secure Shell (SSH)](./secure-shell/index.md)
 
 ## Resources and References
 

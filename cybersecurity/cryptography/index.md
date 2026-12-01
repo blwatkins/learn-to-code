@@ -13,7 +13,7 @@ The following guides provide an introduction to various cryptography topics that
 
 ## Guides
 
-- [Asymmetric Encryption](./asymmetric-encryption)
+- [Asymmetric Encryption](./asymmetric-encryption/index.md)
 
 ## Resources and References
 
